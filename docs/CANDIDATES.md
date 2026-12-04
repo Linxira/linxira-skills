@@ -244,6 +244,28 @@ Key findings:
   Anthropic's proprietary spreadsheet workflow. It is not an independent
   redistributable source.
 
+### Deferred: oil-oil UI And Presentation Family
+
+Status: **deferred pending per-repository license normalization** (2026-12-01).
+This is a discovery record only; no repository is an active source track and no
+skill body is copied into `skills/`.
+
+| Repository | License signal | Core shape | Review focus |
+| --- | --- | --- | --- |
+| `oil-oil/oil-ui` | MIT with `LICENSE` | 20 core Markdown, 8 scripts; embedded motion skill | UI direction, screenshot review, screenshot/browser dependencies, paid image adapter |
+| `oil-oil/oil-slide` | MIT with `LICENSE` | 5 core Markdown, 14 scripts | Overlaps `ppt-master` / `html-to-pptx` / academic presentation; choose one canonical path |
+| `oil-oil/oil-motion` | MIT with `LICENSE` | Motion guidance and scripts | Split from or align with embedded `oil-motion-effect` |
+| `oil-oil/oil-icon` | MIT with `LICENSE` | Icon-system generation | Optional visual profile; dependency review |
+| `oil-oil/beautify-github-readme` | MIT with `LICENSE` | README design workflow | Optional documentation profile; not core |
+| `oil-oil/draw-ui` | README says MIT; no `LICENSE` file | UI mockup and screenshot-to-code | Not eligible for direct copying; clean-room only after clarification |
+| `oil-oil/selector` | README says MIT; no `LICENSE` file | Browser element picker | Not eligible for direct copying; low priority |
+
+Re-entry condition: every candidate repository has a complete checked-in
+license, or written permission covers the reviewed files. Then run the normal
+provenance, overlap, dependency, risk, and profile review before deciding between
+direct vendoring, adaptation, or clean-room implementation. Do not bulk-copy the
+author's repositories as a shortcut.
+
 ## Evaluation Notes
 
 - Star count is a discovery signal, not a quality score.

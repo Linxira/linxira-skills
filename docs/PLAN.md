@@ -212,6 +212,37 @@ pass on supported platforms.
 
 Priority means review order, not automatic inclusion.
 
+## Deferred Candidate Family: oil-oil UI And Presentation Skills
+
+Status: **deferred** as of 2026-12-01. Not a source track; no skill, profile,
+catalog, or npm payload entry is created from this family yet.
+
+Candidate repositories:
+
+- `oil-ui` — UI/UX design workflow; MIT with `LICENSE`.
+- `oil-slide` — design-first presentations and PPTX handoff; MIT with `LICENSE`.
+- `oil-motion` and embedded `oil-motion-effect` — motion guidance; MIT.
+- `oil-icon` — icon-system generation; MIT.
+- `beautify-github-readme` — README design workflow; MIT.
+- `draw-ui` and `selector` — README-only MIT signal, but no checked-in
+  `LICENSE` file; not eligible for direct copying or redistribution.
+
+Evaluation note: `oil-ui` core is approximately 20 Markdown files plus eight
+scripts; `oil-slide` core is five Markdown files plus fourteen scripts. The
+repositories are larger than their core skills because of READMEs, duplicate
+plugin assets, tests, and demo media. `oil-slide` also overlaps the existing
+`ppt-master`, `html-to-pptx`, and `academic-presentation-*` stack, so a future
+review must choose one canonical delivery path rather than add a fourth
+presentation workflow.
+
+Re-entry gate: wait until the author's per-repository licensing is normalized
+(every candidate repository has a checked-in license, or we have written
+permission), then run the full provenance/license/overlap/risk review. Decide
+per skill between direct vendoring, manual adaptation, and clean-room rewrite.
+This roadmap entry does not authorize a bulk migration, an ISO build, or a
+release; image builds remain explicitly owner-gated, and Zeta integration work
+remains pending.
+
 ## Linux Implementation Direction
 
 Linux skills are organized by task, not duplicated by distribution. Every
