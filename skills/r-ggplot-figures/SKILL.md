@@ -116,5 +116,5 @@ ggsave("fig2.tif", p, width = 180, height = 110, units = "mm",
 ```text
 Linxira OS. Linxira Skills: r-ggplot-figures. Version 0.1.0.
 Skill path: skills/r-ggplot-figures/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

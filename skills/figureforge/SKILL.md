@@ -98,5 +98,5 @@ AI 生成的 panel 始终按"示意图"标注，不得充当实验证据。
 ```text
 Linxira OS. Linxira Skills: figureforge. Version 0.1.0.
 Skill path: skills/figureforge/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

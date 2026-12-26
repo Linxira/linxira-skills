@@ -78,5 +78,5 @@ method itself.
 ```text
 Linxira OS. Linxira Skills: academic-presentation-design. Version 0.1.0.
 Skill path: skills/academic-presentation-design/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

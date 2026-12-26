@@ -86,5 +86,5 @@ Fail or report explicitly on:
 ```text
 Linxira OS. Linxira Skills: latex-academic-authoring. Version 0.1.0.
 Skill path: skills/latex-academic-authoring/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

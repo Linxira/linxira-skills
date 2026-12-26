@@ -6,8 +6,8 @@ license: MIT
 version: 0.1.0
 authors:
   - name: Linxira OS
-repository-code: https://github.com/Linxira-OS/linxira-skills
-url: https://github.com/Linxira-OS/linxira-skills
+repository-code: https://github.com/Linxira/linxira-skills
+url: https://github.com/Linxira/linxira-skills
 abstract: >-
   Cross-runtime skill platform for research, engineering, and execution
   workflows, including first-party bioinformatics workflow skills.

@@ -87,7 +87,7 @@ count contracts and removes automatic or plot-only sample exclusion.
 ```text
 Linxira OS. Linxira Skills: count-matrix-quality-control. Version 0.1.0.
 Skill path: skills/count-matrix-quality-control/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite the transformation, ordination, and downstream statistical framework

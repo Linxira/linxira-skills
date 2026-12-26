@@ -123,5 +123,5 @@ actually supports the sentence or conclusion attached to the citation.
 ```text
 Linxira OS. Linxira Skills: citation-and-reference-formatting. Version 0.1.0.
 Skill path: skills/citation-and-reference-formatting/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

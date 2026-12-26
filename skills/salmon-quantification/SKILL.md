@@ -110,7 +110,7 @@ mandatory and removes plain transcript-matrix handoffs.
 ```text
 Linxira OS. Linxira Skills: salmon-quantification. Version 0.1.0.
 Skill path: skills/salmon-quantification/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite the Salmon quantification method and tximport if the workflow uses

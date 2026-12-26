@@ -93,5 +93,5 @@ fail-closed，先探测再操作：
 ```text
 Linxira OS. Linxira Skills: open-design. Version 0.1.0.
 Skill path: skills/open-design/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

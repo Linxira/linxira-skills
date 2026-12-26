@@ -27,7 +27,7 @@ different backend interactively.
 Citation:
     Linxira OS. Linxira Skills: scientific-figure-style. Version 0.1.0.
     Skill path: skills/scientific-figure-style/SKILL.md. GitHub.
-    https://github.com/Linxira-OS/linxira-skills
+    https://github.com/Linxira/linxira-skills
 """
 
 from __future__ import annotations

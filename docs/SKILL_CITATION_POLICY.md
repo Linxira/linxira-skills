@@ -13,7 +13,7 @@ At minimum, cite the software artifact itself:
 
 ```text
 Linxira OS. Linxira Skills. Version 0.1.0. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Use `CITATION.cff` when a tool can ingest a machine-readable software citation.
@@ -25,7 +25,7 @@ For a skill body, cite the repository and the exact path:
 ```text
 Linxira OS. Linxira Skills: <skill-name>. Version <version or commit>.
 Skill path: skills/<skill-name>/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Example:
@@ -33,7 +33,7 @@ Example:
 ```text
 Linxira OS. Linxira Skills: bulk-rnaseq-analysis. Version 0.1.0.
 Skill path: skills/bulk-rnaseq-analysis/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 If the work depends on an unreleased repository state, cite the full Git commit

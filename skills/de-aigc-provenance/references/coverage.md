@@ -106,5 +106,5 @@ Never merge these lists into a single "clean" claim.
 ```text
 Linxira OS. Linxira Skills: de-aigc-provenance. Version 0.1.0.
 Skill path: skills/de-aigc-provenance/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

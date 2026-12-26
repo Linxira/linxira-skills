@@ -6,7 +6,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Linxira-OS/linxira-skills.git"
+    "url": "git+https://github.com/Linxira/linxira-skills.git"
   },
   "bin": {
     "linxira-skills": "./dist/linxira-skills.js"

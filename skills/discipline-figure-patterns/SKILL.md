@@ -100,5 +100,5 @@ Then **Navigation** to sibling disciplines and a **Citation** block.
 ```text
 Linxira OS. Linxira Skills: discipline-figure-patterns. Version 0.1.0.
 Skill path: skills/discipline-figure-patterns/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

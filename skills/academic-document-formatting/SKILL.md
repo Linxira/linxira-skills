@@ -71,5 +71,5 @@ the active toolchain and preserve the user's chosen authoring system.
 ```text
 Linxira OS. Linxira Skills: academic-document-formatting. Version 0.1.0.
 Skill path: skills/academic-document-formatting/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

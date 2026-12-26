@@ -89,7 +89,7 @@ and durable-artifact requirements.
 ```text
 Linxira OS. Linxira Skills: gene-set-enrichment-analysis. Version 0.1.0.
 Skill path: skills/gene-set-enrichment-analysis/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite the actual enrichment implementation and gene-set source used in the

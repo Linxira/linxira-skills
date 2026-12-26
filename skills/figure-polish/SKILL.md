@@ -101,5 +101,5 @@ State for every processed panel: software and version, operation, parameters, sc
 ```text
 Linxira OS. Linxira Skills: figure-polish. Version 0.1.0.
 Skill path: skills/figure-polish/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

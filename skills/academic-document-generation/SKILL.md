@@ -70,5 +70,5 @@ the user has approved output locations and the required renderer is installed.
 ```text
 Linxira OS. Linxira Skills: academic-document-generation. Version 0.1.0.
 Skill path: skills/academic-document-generation/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

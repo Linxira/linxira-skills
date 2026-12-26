@@ -84,5 +84,5 @@ claims.
 ```text
 Linxira OS. Linxira Skills: manuscript-structure-and-argument. Version 0.1.0.
 Skill path: skills/manuscript-structure-and-argument/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

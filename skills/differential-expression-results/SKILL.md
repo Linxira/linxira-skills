@@ -82,7 +82,7 @@ semantics and removes post-hoc filtering advice.
 ```text
 Linxira OS. Linxira Skills: differential-expression-results. Version 0.1.0.
 Skill path: skills/differential-expression-results/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 If exported results are used in a publication, also cite the underlying model

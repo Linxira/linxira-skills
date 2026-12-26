@@ -108,7 +108,7 @@ coefficient-shrinkage guidance and makes model estimability an explicit gate.
 ```text
 Linxira OS. Linxira Skills: differential-expression-deseq2. Version 0.1.0.
 Skill path: skills/differential-expression-deseq2/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite DESeq2 and any shrinkage method actually used, such as apeglm or

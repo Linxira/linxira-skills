@@ -75,5 +75,5 @@ that the figure stands without narration.
 ```text
 Linxira OS. Linxira Skills: scientific-figures-and-tables. Version 0.1.0.
 Skill path: skills/scientific-figures-and-tables/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

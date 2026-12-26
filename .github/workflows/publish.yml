@@ -10,7 +10,7 @@ name: Publish
 # duplicate-publish loops.
 #
 # Requires the npm-side trusted publisher binding to match exactly:
-#   repository owner/name: Linxira-OS/linxira-skills
+#   repository owner/name: Linxira/linxira-skills
 #   workflow filename:     publish.yml
 #   environment:           npm
 # No NPM_TOKEN secret is used.

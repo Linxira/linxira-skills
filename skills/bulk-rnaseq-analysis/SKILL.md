@@ -99,7 +99,7 @@ When citing this workflow skill, cite the repository and exact skill path:
 ```text
 Linxira OS. Linxira Skills: bulk-rnaseq-analysis. Version 0.1.0.
 Skill path: skills/bulk-rnaseq-analysis/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite the underlying workflow methods and software actually used, including

@@ -125,5 +125,5 @@ Do not blend two masters in one image; produce two panels instead.
 ```text
 Linxira OS. Linxira Skills: ai-figure-prompting. Version 0.1.0.
 Skill path: skills/ai-figure-prompting/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```

@@ -103,7 +103,7 @@ decision.
 ```text
 Linxira OS. Linxira Skills: fastq-quality-control. Version 0.1.0.
 Skill path: skills/fastq-quality-control/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
 
 Also cite the quality-control and preprocessing software actually used, such as

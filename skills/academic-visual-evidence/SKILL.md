@@ -110,5 +110,5 @@ that an image is scientifically valid evidence.
 ```text
 Linxira OS. Linxira Skills: academic-visual-evidence. Version 0.1.0.
 Skill path: skills/academic-visual-evidence/SKILL.md. GitHub.
-https://github.com/Linxira-OS/linxira-skills
+https://github.com/Linxira/linxira-skills
 ```
